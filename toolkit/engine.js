@@ -187,7 +187,7 @@ function captions(ctx, t) {
   const a = clamp((t - ph.start) / 0.12);
   let cur = -1;
   for (const r of ph.rows) for (const i of r) if (TL.words[i].start - 0.05 <= t) cur = i;
-  ctx.save(); ctx.font = `700 64px ${FONT}`; ctx.textBaseline = 'middle';
+  ctx.save(); ctx.font = `700 64px ${FONT}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   const sp = ctx.measureText(' ').width, lh = 92;
   const rows = ph.rows.map(r => ({ r, w: r.reduce((s, i) => s + ctx.measureText(TL.words[i].w).width, 0) + sp * (r.length - 1) }));
   const maxw = Math.max(...rows.map(x => x.w));
@@ -237,7 +237,7 @@ function renderAt(ctx, t, opts = {}) {
   t = clamp(t, 0, TL.duration - 1e-3);
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.fillStyle = C.sh; ctx.fillRect(0, 0, W, H);
-  SCENE.draw(ctx, t, opts);
+  ctx.save(); SCENE.draw(ctx, t, opts); ctx.restore();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   dust(ctx, t);
   vignette(ctx);
