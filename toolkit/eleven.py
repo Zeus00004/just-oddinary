@@ -3,15 +3,16 @@
 usage: python3 eleven.py script.json outdir
 script.json: {"lines": [...], "voice_id": optional}
 Writes outdir/voice.mp3, outdir/words.json ([{w,start,end,line}]), outdir/timings.json (per line).
-Key: ~/.secrets/elevenlabs_key ; default voice: ~/.secrets/elevenlabs_voice
+Key: $ELEVEN_KEY (or ~/.secrets/elevenlabs_key); default voice: Brady J
 """
 import json, os, sys, base64, urllib.request, subprocess
 
 home = os.path.expanduser("~/.secrets")
-key = open(f"{home}/elevenlabs_key").read().strip()
+key = os.environ.get("ELEVEN_KEY") or open(f"{home}/elevenlabs_key").read().strip()
+DEFAULT_VOICE = "eVbXsk380msCd98VvvmQ"   # Brady J
 script = json.load(open(sys.argv[1])); out = sys.argv[2]
 os.makedirs(out, exist_ok=True)
-voice = script.get("voice_id") or open(f"{home}/elevenlabs_voice").read().strip()
+voice = script.get("voice_id") or DEFAULT_VOICE
 text = " ".join(script["lines"])
 body = json.dumps({"text": text, "model_id": script.get("model_id", "eleven_multilingual_v2"),
                    "voice_settings": script.get("voice_settings", {"stability": 0.3, "similarity_boost": 0.8, "style": 0.55,

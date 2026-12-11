@@ -30,7 +30,8 @@ html_path = f"{wd}/render_page.html"
 open(html_path, "w").write(page_html())
 
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--disable-gpu", "--force-color-profile=srgb"])
+    exe = next((x for x in ("/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser") if os.path.exists(x)), None)
+    b = p.chromium.launch(executable_path=exe, args=["--disable-gpu", "--force-color-profile=srgb"])
     pg = b.new_page(viewport={"width": 1080, "height": 1920})
     errs = []
     pg.on("pageerror", lambda e: errs.append(str(e)))
