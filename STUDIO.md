@@ -12,7 +12,7 @@ ElevenLabs key, which the run's own instructions give it (never write it into th
   - Sheet `Plan`, columns A–N: Day, Date, Time (WITA), Length test, Target (s), Topic, Hook, Visual concept, ~Words, Status (Planned/Made/Posted), YT views 24h, IG views 24h, YT avg % viewed, Notes.
   - Sheet `Length test` averages results per length bucket. Do not edit its formulas.
 - **Posting**: Composio MCP (`COMPOSIO_*` tools). YouTube account and Instagram `@just.oddinary` are connected. TikTok is not used.
-- **Voice**: ElevenLabs, voice **Brady J** (`eVbXsk380msCd98VvvmQ`), model `eleven_multilingual_v2`, settings stability 0.3, similarity 0.8, style 0.55, speaker boost on. Always `/with-timestamps` (exact word timing).
+- **Voice**: ElevenLabs, voice **Brady J** (`eVbXsk380msCd98VvvmQ`), model **`eleven_v4`**, stability **0.5**, similarity **0.75** (v4 has no style/speed/speaker-boost settings), output **MP3 44.1 kHz 128 kbps** (`mp3_44100_128`). Always `/with-timestamps` (exact word timing). These are the defaults in `toolkit/eleven.py` (owner's choice, 2026-12-20): do not override them.
 - Time zone: **Asia/Makassar (WITA, UTC+8)**. Slots: **11:30, 17:30, 20:30**.
 
 ## Setup in a fresh workspace
@@ -29,7 +29,7 @@ python3 -c "import playwright"   # Chrome lives at /usr/bin/google-chrome in thi
 Work dir per video: `/home/claude/work/<date>_<slot>/`.
 
 1. **Script** → `script.json` `{"title": ..., "lines": [...]}`. One sentence or clause per line (8–12 lines).
-   Length by the sheet's bucket: Short 30–37 s, Mid 45–55 s, Long 60–70 s. Brady speaks ≈ 2.3 words/s.
+   Length by the sheet's bucket: Short 30–37 s, Mid 45–55 s, Long 60–70 s. Brady (Eleven v4) speaks ≈ **2.7 words/s**, so aim for about Short 85–95, Mid 125–145, Long 165–185 words (the sheet's ~Words column still uses the old 2.4 rate: ignore it).
    Hook in the first line. Plain spoken English. No call to action, no "follow", no brand mention.
    Facts must be right: for science/tech claims, check with a web search when unsure and hedge ("about", "can").
 2. **Voice**: `python3 toolkit/eleven.py work/script.json work/` → `voice.mp3`, `words.json`, `timings.json`.
@@ -47,8 +47,19 @@ Work dir per video: `/home/claude/work/<date>_<slot>/`.
    `python3 toolkit/audio.py work/ work/sfx.json` (prints loudness; aim −14 LUFS, true peak ≤ −1 dBTP).
 7. **Render**: `python3 toolkit/render.py work/ toolkit/scenes/scene_<slug>.js video` → `silent.mp4`, then
    `ffmpeg -i silent.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart -shortest final.mp4`
-8. **Thumbnail**: `render.py work/ scene thumb <t> "<2-5 words from the script>"`, scale to 720×1280.
-9. Check 3–4 frames of `final.mp4` with ffmpeg `-ss` and look at them. Commit the scene module.
+8. **Thumbnail — "Big question" style** (owner's choice, 2026-12-20). A standalone poster, NOT a frame of the video:
+   write `toolkit/thumbs/thumb_<slug>.js` defining `const THUMB = {lines, body, mood?, top?, bot?, prop(ctx)}` (see `toolkit/thumbkit.js`
+   and the existing files in `toolkit/thumbs/` for examples), then `python3 toolkit/thumb.py toolkit/thumbs/thumb_<slug>.js work/thumb.png`
+   (writes `thumb.png` 1080×1920 and `thumb.jpg` 720×1280).
+   - `lines`: the hook as a question or bold claim in 3–4 short ALL-CAPS lines (≤ ~12 characters each): a small lead-in line,
+     the key word line in `C.cyan`, the last line in `C.amber`, the rest `C.white`. E.g. HOW DOES / WI-FI GO / THROUGH / WALLS?
+     Curiosity, not a summary; never reveal the answer. Words must be true to the script.
+   - The big surprised stickman bottom-left is drawn for you (pick `body` colour). `prop(ctx)` draws ONE bold, glowing topic object in the
+     lower-right (x 560–1080, y 1150–1900) with the kit helpers (`tkBricks`, `tkRings`, `tkSun`, `tkBolt`, `bloom`, `rr`, `badge`…).
+   - Look at the result; text must not touch the character or the prop. Copy `thumb.jpg` to `media/<YYYY-MM-DD>_<HHMM>_<slug>.jpg`.
+9. Check 3–4 frames of `final.mp4` with ffmpeg `-ss` and look at them. Commit the scene module and the thumb module.
+10. **Save the project files** so a video can be re-made later: copy `script.json`, `events.json` and `sfx.json` to
+    `projects/<YYYY-MM-DD>_<HHMM>_<slug>/` and commit them with the video.
 
 ### Style rules (from the channel's template)
 - Night palette: navy #0F1B2D→#16263B, slate #2A3A50, amber light #F2B25C; bodies coral/violet/teal/mustard; heads near-black; cyan rim light. Moody sets with a light source, bloom, dust, vignette. Not bright daylight, no outlines on bodies.
@@ -77,7 +88,10 @@ res, err = upload_local_file("/home/user/v.mp4"); print(err, res.get("s3key"))
 - **YouTube**: `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `videoFile {name, mimetype: video/mp4, s3key}`, categoryId `28`,
   title `<title> #shorts`, description: one-line summary + `#shorts #tech #explained` (adapt hashtags to the topic).
   Composio's shared Google project has a daily upload cap that resets at **16:00 WITA**; uploads after that are most reliable.
-- **Instagram**: `INSTAGRAM_POST_IG_USER_MEDIA` (`ig_user_id: "me"`, `media_type: REELS`, `share_to_feed: true`, `video_file` as above, caption ≤ 2 lines + 4 hashtags),
+  Then set the thumbnail: `YOUTUBE_UPDATE_THUMBNAIL` with `videoId` and `thumbnailUrl` = the raw GitHub URL of `media/<file>.jpg`
+  (needs a phone-verified channel; if it is refused, note "YT thumb not set" in the row and carry on).
+- **Instagram**: `INSTAGRAM_POST_IG_USER_MEDIA` (`ig_user_id: "me"`, `media_type: REELS`, `share_to_feed: true`, `video_file` as above,
+  `cover_url` = `https://raw.githubusercontent.com/Zeus00004/just-oddinary/main/media/<same name>.jpg` when that file exists, caption ≤ 2 lines + 4 hashtags),
   then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` with the container id (`max_wait_seconds: 240`). Get the permalink with `INSTAGRAM_GET_IG_MEDIA`.
-- After posting, set the sheet row's Status to `Posted` and put the links in Notes. When a file has posted on both platforms, `git rm` it from `media/`.
+- After posting, set the sheet row's Status to `Posted` and put the links in Notes. When a file has posted on both platforms, `git rm` it (the `.mp4` and its `.jpg`) from `media/`.
 - Commits end with the session's attribution lines.
