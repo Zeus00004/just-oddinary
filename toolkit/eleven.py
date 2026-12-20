@@ -14,11 +14,10 @@ script = json.load(open(sys.argv[1])); out = sys.argv[2]
 os.makedirs(out, exist_ok=True)
 voice = script.get("voice_id") or DEFAULT_VOICE
 text = " ".join(script["lines"])
-body = json.dumps({"text": text, "model_id": script.get("model_id", "eleven_multilingual_v2"),
-                   "voice_settings": script.get("voice_settings", {"stability": 0.3, "similarity_boost": 0.8, "style": 0.55,
-                                      "use_speaker_boost": True})}).encode()
+body = json.dumps({"text": text, "model_id": script.get("model_id", "eleven_v4"),
+                   "voice_settings": script.get("voice_settings", {"stability": 0.5, "similarity_boost": 0.75})}).encode()
 req = urllib.request.Request(
-    f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_192",
+    f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=" + script.get("output_format", "mp3_44100_128"),
     data=body, headers={"xi-api-key": key, "Content-Type": "application/json"})
 try:
     r = json.load(urllib.request.urlopen(req, timeout=180))
