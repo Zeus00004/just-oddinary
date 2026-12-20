@@ -1,0 +1,10 @@
+{"sun": [0, "Sun"], "rise": [0, "rise"], "sixteen": [0, "sixteen"],
+ "station": [1, "Station"], "four": [1, "four"], "above": [1, "above"],
+ "races": [2, "races"], "twenty": [2, "twenty"], "hour": [2, "hour"],
+ "circles": [3, "circles"], "ninety": [3, "ninety"],
+ "daylight": [4, "daylight"], "night": [4, "night"], "over": [4, "over"],
+ "float": [5, "float"], "gravity": [5, "gravity"], "falling": [5, "falling"],
+ "water": [6, "water"], "ball": [6, "ball"],
+ "bedtime": [7, "bedtime"], "bag": [7, "sleeping"], "wall": [7, "wall"],
+ "clock": [8, "clock"], "windows": [8, "windows"], "track": [8, "track"],
+ "sleep": [9, "sleep"], "five": [9, "five"], "miss": [9, "miss"]}

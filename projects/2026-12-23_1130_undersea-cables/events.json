@@ -1,0 +1,12 @@
+{"overseas": [0, "overseas"], "bottom": [0, "bottom"], "sea": [0, "sea", 2],
+ "sats": [1, "satellites"], "cables": [1, "cables"], "floor": [1, "floor"],
+ "deep": [2, "deep"], "hose": [2, "hose"],
+ "strands": [3, "strands"], "glass": [3, "glass"], "hair": [3, "hair"],
+ "flashes": [4, "flashes"], "light4": [4, "light"], "billions": [4, "billions"],
+ "races": [5, "races"], "bouncing": [5, "bouncing"], "escape": [5, "escape"],
+ "colours": [6, "colours"], "stream": [6, "stream"],
+ "fades": [7, "fades"], "fifty": [7, "fifty"], "repeater": [7, "repeater"], "boosts": [7, "boosts"],
+ "million": [8, "million"], "circle": [8, "circle"], "twentyfive": [8, "twenty"],
+ "sharks": [9, "sharks"], "anchors": [9, "anchors"], "nets": [9, "nets"],
+ "breaks": [10, "breaks"], "route": [10, "route"], "notice": [10, "notice"],
+ "video": [11, "video"], "world": [11, "world"], "crossed": [11, "crossed"], "lightend": [11, "light"]}
