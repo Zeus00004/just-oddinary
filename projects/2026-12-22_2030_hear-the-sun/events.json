@@ -1,0 +1,70 @@
+{
+"space": [
+0,
+"space"
+],
+"sun": [
+0,
+"Sun"
+],
+"boiling": [
+1,
+"boiling"
+],
+"bubbles": [
+1,
+"bubbles"
+],
+"crashing": [
+1,
+"crashing"
+],
+"roar": [
+2,
+"roar"
+],
+"hundred": [
+2,
+"hundred"
+],
+"earth": [
+2,
+"Earth"
+],
+"jack": [
+3,
+"jackhammer"
+],
+"allday": [
+3,
+"all"
+],
+"conv": [
+4,
+"conversation"
+],
+"shout": [
+4,
+"shout"
+],
+"empty": [
+5,
+"empty"
+],
+"nothing": [
+5,
+"nothing"
+],
+"sound5": [
+5,
+"sound"
+],
+"roaring": [
+6,
+"roaring"
+],
+"hear": [
+6,
+"hear"
+]
+}

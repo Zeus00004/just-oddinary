@@ -1,0 +1,90 @@
+{
+"know": [
+0,
+"know"
+],
+"purpose": [
+1,
+"purpose"
+],
+"password": [
+2,
+"password"
+],
+"goes": [
+2,
+"goes"
+],
+"scrambler": [
+2,
+"scrambler"
+],
+"one-way": [
+2,
+"one-way"
+],
+"hash": [
+2,
+"hash"
+],
+"back": [
+3,
+"back"
+],
+"keeps": [
+4,
+"keeps"
+],
+"only": [
+4,
+"only"
+],
+"Log": [
+5,
+"Log"
+],
+"scrambles": [
+5,
+"scrambles"
+],
+"type": [
+5,
+"type"
+],
+"match": [
+6,
+"match"
+],
+"in.": [
+6,
+"in."
+],
+"Steal": [
+7,
+"Steal"
+],
+"database": [
+7,
+"database"
+],
+"jumbles": [
+7,
+"jumbles"
+],
+"not": [
+7,
+"not"
+],
+"email": [
+8,
+"email"
+],
+"old": [
+8,
+"old"
+],
+"flag": [
+8,
+"flag"
+]
+}

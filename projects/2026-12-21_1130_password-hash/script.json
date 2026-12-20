@@ -1,0 +1,14 @@
+{
+ "title": "2026-12-21_1130_password-hash",
+ "lines": [
+  "A good website doesn't know your password.",
+  "On purpose.",
+  "Sign up, and your password goes through a one-way scrambler, a hash.",
+  "Out comes a jumble that can't be turned back.",
+  "The site keeps only the jumble.",
+  "Log in, and it scrambles what you type...",
+  "and if they match, you're in.",
+  "Steal the database, and you get jumbles, not passwords.",
+  "So if a site can email you your old password... that's a red flag."
+ ]
+}
