@@ -1,0 +1,9 @@
+{"y1895": [0, "1895"], "card": [0, "card"], "screen": [0, "screen"], "glowing": [0, "glowing"], "glow": [0, "glow", 2],
+ "name": [1, "Röntgen"], "electricity": [1, "electricity"], "air": [1, "air"],
+ "blocked": [2, "blocked"], "light": [2, "light"],
+ "coated": [3, "coated"], "bench": [3, "bench"], "green": [3, "green"], "dark": [3, "dark"],
+ "invisible": [4, "invisible"], "out": [4, "out"], "x": [4, "X,"], "unknown": [4, "unknown"],
+ "weeks": [5, "weeks"], "alone": [5, "alone"], "paper": [5, "paper"], "wood": [5, "wood"], "book": [5, "book"],
+ "held": [6, "held"], "hand": [6, "hand"], "bones": [6, "bones"],
+ "wife": [7, "wife"], "ring": [7, "ring"],
+ "months": [8, "months"], "doctors": [8, "doctors"], "bullets": [8, "bullets"], "broken": [8, "broken"]}

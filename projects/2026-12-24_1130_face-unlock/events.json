@@ -1,0 +1,6 @@
+{"dark": [0, "darkness"], "trick": [0, "trick"], "look": [1, "look"], "map": [1, "map"],
+ "projector": [2, "projector"], "thirty": [2, "thirty"], "infrared": [2, "infrared"],
+ "see": [3, "can't"], "camera": [3, "camera"],
+ "curves": [4, "curves"], "nose": [4, "nose"], "bends": [4, "bends"],
+ "shape": [5, "3D"], "photo": [6, "photo"], "flat": [6, "flat", 2], "fails": [6, "fails"],
+ "own": [7, "own"], "dark2": [7, "dark"], "matter": [7, "matter"]}
