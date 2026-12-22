@@ -1,0 +1,13 @@
+{"title": "How your phone remembers with the power off", "lines": [
+"Switch your phone off for a year... and your photos are still there. How?",
+"Inside is flash memory: billions of tiny cells packed onto one chip.",
+"Each cell has a little cage, wrapped in an insulating wall.",
+"To save something, the chip pushes electrons right through that wall and into the cage.",
+"Then the power goes off... and they're stuck. There's no easy way out.",
+"Later, the phone checks each cage: full or empty, a zero or a one.",
+"Modern cells can hold a few different levels of charge, so each one stores several bits.",
+"Millions of cells together make a single photo.",
+"There's a catch. Every rewrite wears that insulating wall down a little.",
+"After thousands of rewrites, a cell can start to leak, so your phone quietly spreads the writing around.",
+"And left unpowered for many years, the charge can slowly leak away too."
+]}
