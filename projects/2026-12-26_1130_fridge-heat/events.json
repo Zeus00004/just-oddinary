@@ -1,0 +1,13 @@
+{"make": [0, "make"], "moves": [0, "moves"], "dumps": [0, "dumps"], "kitchen": [0, "kitchen"],
+ "add": [1, "add"], "taken": [1, "taken"],
+ "pump": [2, "pump"], "fluid": [2, "fluid"], "loop": [2, "loop"],
+ "sponge": [3, "sponge"], "soaks": [3, "soaks"], "wrings": [3, "wrings"], "outside": [3, "outside"],
+ "walls": [4, "walls"], "spread": [4, "spread"], "boil": [4, "boil"], "freezing": [4, "freezing"],
+ "warmth": [5, "warmth"], "food": [5, "food"],
+ "motor": [6, "motor"], "compressor": [6, "compressor"], "squeezes": [6, "squeezes"],
+ "hot": [7, "hot"], "hotter": [7, "hotter"],
+ "coils": [8, "coils"], "spills": [8, "spills"], "room": [8, "room"],
+ "cools": [9, "cools"], "liquid": [9, "liquid"], "again": [9, "again"],
+ "sides": [10, "sides"], "warm": [10, "warm"],
+ "door": [11, "door"], "cool2": [11, "cool"],
+ "harder": [12, "harder"], "warmer": [12, "warmer"]}

@@ -1,0 +1,8 @@
+{"d365": [0, "365"], "quarter": [0, "quarter"], "circle": [1, "circle"], "sun": [1, "Sun"],
+ "calendar": [2, "calendar"], "six": [2, "six"], "trip": [2, "trip"],
+ "skip": [3, "Skip"], "pile": [3, "pile"],
+ "century": [4, "century"], "seasons": [4, "seasons"], "weeks": [4, "weeks"],
+ "four": [5, "four"], "extra": [5, "extra"], "feb": [5, "February"],
+ "tiny": [6, "tiny"], "much": [6, "much"],
+ "y1582": [7, "1582"], "tweak": [7, "tweak"], "skipit": [7, "skip"],
+ "y2000": [8, "2000"], "y1900": [8, "1900"], "didnt": [8, "didn"]}
