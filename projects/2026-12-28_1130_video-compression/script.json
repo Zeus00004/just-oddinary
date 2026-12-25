@@ -1,0 +1,15 @@
+{
+ "title": "How streaming sends so little data",
+ "lines": [
+  "Most of the video you're watching... was never actually sent to your phone.",
+  "One second of HD video, stored raw, is close to two hundred megabytes.",
+  "Streaming squeezes that to well under one megabyte.",
+  "The trick: most of each frame is the same as the last one.",
+  "So now and then, the server sends one full picture, called a key frame.",
+  "After that, it mostly sends notes: this block moved a little to the left, that one got brighter.",
+  "The wall behind you, the sky, the sofa... they barely change, so they cost almost nothing.",
+  "Your phone rebuilds each frame from the last one, plus the notes.",
+  "That's why a fast scene full of confetti or rain is so hard to squeeze.",
+  "And when your connection dips, the picture turns blocky... the squeeze just got tighter."
+ ]
+}
