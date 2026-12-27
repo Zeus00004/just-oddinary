@@ -1,0 +1,5 @@
+{"filament": [0, "filament"], "flame": [0, "flame"], "light0": [0, "light"], "chip": [1, "chip"], "layers": [1, "layers"],
+ "spare": [2, "spare"], "gaps": [2, "gaps"], "switch": [3, "Switch"], "rush": [3, "rush"], "border": [3, "border"],
+ "drops": [4, "drops"], "step": [4, "step"], "flash": [5, "flash"], "light5": [5, "light"],
+ "big": [6, "big"], "blue": [6, "blue"], "small": [6, "small"], "red": [6, "red"],
+ "white": [7, "White"], "yellow": [7, "yellow"], "coating": [7, "coating"], "wire": [8, "wire"], "less": [8, "less"], "heat": [8, "heat"]}

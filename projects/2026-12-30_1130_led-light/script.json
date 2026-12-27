@@ -1,0 +1,11 @@
+{"title": "How an LED makes light", "lines": [
+"An LED has no filament, no flame... so where does its light come from?",
+"Inside is a tiny chip with two layers.",
+"One has spare electrons. The other has gaps.",
+"Switch it on, and electrons rush across the border.",
+"Each one drops into a gap, like falling down a step...",
+"and the drop comes out as a flash of light.",
+"A big step gives blue light. A small step gives red.",
+"White LEDs are mostly blue ones under a yellow coating.",
+"No hot wire, so far less energy is wasted as heat."
+]}
