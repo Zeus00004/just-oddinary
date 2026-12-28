@@ -1,0 +1,13 @@
+{"title": "How your phone knows it's exactly midnight", "lines": [
+"Tonight, millions of phones will hit midnight at the same second. How do they all agree?",
+"Inside your phone is a tiny quartz crystal.",
+"Give it power, and it vibrates thirty-two thousand, seven hundred and sixty-eight times a second.",
+"The phone counts those wiggles to keep time.",
+"But no crystal is perfect. Heat and cold make it drift, by seconds every week.",
+"So your phone quietly checks in with a time server over the network.",
+"It notes how long the reply took to arrive, and corrects for the trip.",
+"Those servers follow atomic clocks, where caesium atoms set the length of every second.",
+"Just over nine billion of their ticks make exactly one second.",
+"So tonight, when midnight rolls across the world...",
+"every phone in your time zone flips over together, within a fraction of a second."
+]}

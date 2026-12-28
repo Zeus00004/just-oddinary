@@ -1,0 +1,13 @@
+{"colour0": [0, "colour"], "metal0": [0, "metal"],
+ "shell": [1, "shell"], "stars": [1, "stars"], "fuel": [1, "fuel"], "salts": [1, "salts"],
+ "bursts": [2, "bursts"], "white": [2, "white-hot"],
+ "kicks": [3, "kicks"], "electrons": [3, "electrons"], "step": [3, "step"],
+ "stay": [4, "stay"], "fall": [4, "fall"],
+ "flash": [5, "flash"], "exact": [5, "exact"], "colour5": [5, "colour"],
+ "own": [6, "own"], "colour6": [6, "colour"],
+ "strontium": [7, "Strontium"], "sodium": [7, "Sodium"], "barium": [7, "Barium"], "copper": [7, "Copper"],
+ "mix": [8, "Mix"], "purple": [8, "purple"],
+ "blue9": [9, "Blue"], "hot": [9, "hot"], "breaks": [9, "breaks"], "washes": [9, "washes"], "white9": [9, "white"],
+ "centuries": [10, "centuries"], "orange": [10, "orange"], "charcoal": [10, "charcoal"], "iron": [10, "iron"],
+ "eighteen": [11, "eighteen"], "chemists": [11, "chemists"], "metals11": [11, "metals"], "sky": [11, "sky"],
+ "tonight": [12, "tonight"], "metal12": [12, "metal"], "split": [12, "split"]}
