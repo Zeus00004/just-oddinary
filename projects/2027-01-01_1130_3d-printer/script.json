@@ -1,0 +1,18 @@
+{
+ "title": "How a 3D printer builds things layer by layer",
+ "lines": [
+  "A 3D printer doesn't carve anything... it builds an object out of thin air, one layer at a time.",
+  "It starts with a 3D model on a computer.",
+  "A program called a slicer cuts that model into hundreds of thin layers, like a stack of pancakes.",
+  "Each layer is often just a fifth of a millimetre thick.",
+  "Then the printer feeds a thread of plastic into a nozzle heated to about two hundred degrees.",
+  "The plastic melts, squeezes out like toothpaste, and traces the outline of the first layer.",
+  "It cools and hardens in seconds.",
+  "Then the nozzle lifts by one layer, and the next one goes right on top.",
+  "Inside, it rarely prints solid: a honeycomb grid keeps the part strong, light and cheap.",
+  "It can't print onto nothing, so under overhangs it builds thin scaffolding you snap off later.",
+  "Layer after layer, hour after hour, the object rises from the plate.",
+  "That's why a small figure can take an evening... and a big part can take days.",
+  "The same idea now prints rocket engine parts, hearing aids, and even concrete houses."
+ ]
+}
