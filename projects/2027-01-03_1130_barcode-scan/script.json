@@ -1,0 +1,12 @@
+{"title": "How a barcode scanner reads the stripes", "lines": [
+"Those black stripes on almost everything you buy... are a number, written in light and shadow.",
+"When you scan one, a red light sweeps across the stripes.",
+"The white gaps bounce the light back. The black bars swallow it.",
+"A sensor feels the light flicker on and off, like a fast Morse code.",
+"Each stripe comes in just four widths, from thin to extra thick.",
+"On a common shop barcode, every digit is drawn as two bars and two gaps.",
+"Read them all, and you get a twelve-digit number that names the product.",
+"The last digit is a check: a quick sum that catches a misread.",
+"The idea started on a beach in the 1940s, when an inventor drew Morse code in the sand and stretched the dots and dashes into lines.",
+"Decades later, in 1974, the first item ever scanned at a checkout was a pack of chewing gum."
+]}

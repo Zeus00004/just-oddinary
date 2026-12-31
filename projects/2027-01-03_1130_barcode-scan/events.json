@@ -1,0 +1,10 @@
+{"stripes": [0, "stripes"], "number": [0, "number"], "shadow": [0, "shadow"],
+ "scan": [1, "scan"], "red": [1, "red"], "sweeps": [1, "sweeps"],
+ "white": [2, "white"], "bounce": [2, "bounce"], "black": [2, "black"], "swallow": [2, "swallow"],
+ "sensor": [3, "sensor"], "flicker": [3, "flicker"], "morse": [3, "Morse"],
+ "four": [4, "four"], "thin": [4, "thin"], "thick": [4, "thick"],
+ "digit": [5, "digit"], "bars": [5, "bars"], "gaps": [5, "gaps"],
+ "twelve": [6, "twelve"], "names": [6, "names"],
+ "check": [7, "check"], "sum": [7, "sum"], "misread": [7, "misread"],
+ "beach": [8, "beach"], "y1940": [8, "1940s"], "sand": [8, "sand"], "stretched": [8, "stretched"], "lines": [8, "lines"],
+ "y1974": [9, "1974"], "first": [9, "first"], "gum": [9, "gum"]}
