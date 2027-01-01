@@ -1,0 +1,14 @@
+{"title": "How a computer chip thinks with billions of tiny switches", "lines": [
+"Your phone's brain is made of switches... billions of them, each smaller than most viruses.",
+"Each switch is a transistor, and it does just one thing: let electricity through, or block it.",
+"On means one. Off means zero.",
+"A tiny voltage on its gate decides which, like a finger on a tap.",
+"On its own, one switch is pretty dumb. But wire a few together, and you get a gate that can make a decision.",
+"This one only turns on if both of its inputs are on.",
+"Chain a handful of gates, and they can add two numbers.",
+"Everything a computer does is built from that one trick, stacked higher and higher.",
+"Chain millions, and they can draw a screen, play music, or recognise your voice.",
+"A top phone chip packs around twenty billion transistors onto silicon about the size of a fingernail.",
+"And they flip billions of times every second, in step with a ticking clock.",
+"So every photo, every message, every game... is really just an unimaginable number of switches, flicking on and off."
+]}

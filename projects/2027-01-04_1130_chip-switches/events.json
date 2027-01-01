@@ -1,0 +1,12 @@
+{"switches": [0, "switches"], "billions": [0, "billions"], "viruses": [0, "viruses"],
+ "transistor": [1, "transistor"], "through": [1, "through"], "block": [1, "block"],
+ "one": [2, "one"], "zero": [2, "zero"],
+ "voltage": [3, "voltage"], "tap": [3, "tap"],
+ "dumb": [4, "dumb"], "wire": [4, "wire"], "gate": [4, "gate"], "decision": [4, "decision"],
+ "both": [5, "both"], "inputs": [5, "inputs"],
+ "chain": [6, "Chain"], "add": [6, "add"],
+ "everything": [7, "Everything"], "stacked": [7, "stacked"],
+ "millions": [8, "millions"], "screen": [8, "screen"], "music": [8, "music"], "voice": [8, "voice"],
+ "twenty": [9, "twenty"], "fingernail": [9, "fingernail"],
+ "flip": [10, "flip"], "clock": [10, "clock"],
+ "photo": [11, "photo"], "message": [11, "message"], "game": [11, "game"], "unimaginable": [11, "unimaginable"], "flicking": [11, "flicking"]}
