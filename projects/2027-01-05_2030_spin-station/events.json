@@ -1,0 +1,11 @@
+{"space": [0, "space"], "walking": [0, "walking"], "earth0": [0, "Earth"],
+ "magic": [1, "magic"], "wheel": [1, "wheel"], "turning": [1, "turning"],
+ "spins": [2, "spins"], "pushing": [2, "pushing"], "inward": [2, "inward"], "weight": [2, "weight"],
+ "curves": [3, "curves"], "head": [3, "head"], "upside": [3, "upside"],
+ "ladder": [4, "ladder"], "lighter": [4, "lighter"], "weightless": [4, "weightless"], "hub": [4, "hub"],
+ "odd": [5, "odd"],
+ "throw": [6, "Throw"], "curve": [6, "curve"], "sideways": [6, "sideways"],
+ "turnhead": [7, "head"], "tilt": [7, "tilt"], "stomach": [7, "stomach"],
+ "run": [8, "Run"], "heavier": [8, "heavier"], "other": [8, "other"], "lighter2": [8, "lighter"],
+ "normal": [9, "normal"], "huge": [9, "huge"], "half": [9, "half"], "twice": [9, "twice"],
+ "window": [10, "window"], "stars": [10, "stars"], "thirty": [10, "thirty"]}

@@ -1,0 +1,12 @@
+{
+ "title": "How a fingerprint sensor reads your finger",
+ "lines": [
+  "Your fingertip is a tiny mountain range... and your phone maps it in a blink.",
+  "Those swirls are ridges and valleys, and no two fingers are known to match.",
+  "Under the sensor sits a grid of thousands of tiny metal plates.",
+  "A ridge pressing down changes a plate's charge more than a valley, with its tiny gap of air.",
+  "Plate by plate, those charges become a map.",
+  "The phone doesn't keep the picture. It keeps key points: where ridges end, and where they split.",
+  "Next time, it checks if those points line up... and you're in."
+ ]
+}

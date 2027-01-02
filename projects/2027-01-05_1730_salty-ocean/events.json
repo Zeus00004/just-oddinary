@@ -1,0 +1,10 @@
+{"fresh": [0, "fresh"], "salty": [0, "salty"],
+ "rain": [1, "rain"], "acidic": [1, "acidic"], "rock": [1, "rock"], "dissolves": [1, "dissolves"],
+ "minerals": [2, "minerals"], "streams": [2, "streams"],
+ "rivers": [3, "Rivers"], "little": [3, "little"], "taste": [3, "taste"],
+ "sea": [4, "sea"],
+ "sun": [5, "Sun"], "lifts": [5, "lifts"], "vapour": [5, "vapour"], "stays": [5, "stays"],
+ "falls": [6, "falls"], "cycle": [6, "cycle"], "again": [6, "again"], "millions": [6, "millions"],
+ "vents": [7, "vents"], "volcanoes": [7, "volcanoes"],
+ "litre": [8, "litre"], "g35": [8, "35"],
+ "spread": [9, "Spread"], "land": [9, "land"], "m150": [9, "150"], "thick": [9, "thick"]}

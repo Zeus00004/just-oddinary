@@ -1,0 +1,7 @@
+{"mountain": [0, "mountain"], "maps": [0, "maps"], "blink": [0, "blink"],
+ "ridges": [1, "ridges"], "valleys": [1, "valleys"], "match": [1, "match"],
+ "grid": [2, "grid"], "thousands": [2, "thousands"], "plates": [2, "plates"],
+ "ridge": [3, "ridge"], "charge": [3, "charge"], "valley": [3, "valley"], "air": [3, "air"],
+ "plate": [4, "Plate"], "map": [4, "map"],
+ "picture": [5, "picture"], "keypoints": [5, "key"], "end": [5, "end"], "split": [5, "split"],
+ "checks": [6, "checks"], "line": [6, "line"], "in": [6, "in."]}
